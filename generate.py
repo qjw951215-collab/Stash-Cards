@@ -1,0 +1,16 @@
+import json
+from pathlib import Path
+import yaml
+root='https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/'
+tiles=[]
+scripts={}
+for line in Path('groups.txt').read_text().splitlines():
+    group,color,icon,target=line.split()
+    name='sc-'+icon
+    scripts[name]={'url':root+'card.js','interval':86400}
+    tiles.append(dict(name=name,title=group,content='正在检测',collapsed=True,interval=900,
+      icon=root+'icons/'+icon+'.png',backgroundColor='#707887',
+      argument=json.dumps(dict(group=group,color='#'+color,url='https://'+target),ensure_ascii=False)))
+config=dict(name='策略组卡片',desc='显示所选节点与服务入口连通状态',category='网络工具',tiles=tiles)
+config['script-providers']=scripts
+Path('Cards.stoverride').write_text(yaml.safe_dump(config,allow_unicode=True,sort_keys=False,width=500))
