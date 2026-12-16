@@ -17,7 +17,7 @@ async function check(group,decisions,code,expected,node,api=false){
   await check('🎯Direct',{'🎯 Direct':'DIRECT'},204,'可达 · DIRECT','DIRECT')
   await check('AI',{AI:'Tokyo'},0,'未连通 · Tokyo','Tokyo')
   await check('AI',{},403,'HTTP 403 · Tokyo','Tokyo',true)
-  await check('AI',{},200,'未找到策略组')
+  await check('AI',{Netflix:'A'},200,'未找到策略组')
   await check('AI',{AI:'AI'},200,'策略循环')
   await check('AI',{AI:'REJECT'},200,'已拒绝 · REJECT')
   console.log('7 checks passed')

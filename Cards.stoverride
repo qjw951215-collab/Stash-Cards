@@ -3,14 +3,14 @@ desc: 逐组检测出口归属地、当前节点与服务连通状态
 category: 网络工具
 icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/cards.png
 tiles:
-- name: sc-ip
+- name: sc3-ip
   title: 出口 IP
   content: 正在检测
   collapsed: true
   interval: 900
   icon: globe
   backgroundColor: '#087D93'
-- name: sc-route
+- name: sc3-route
   title: Proxies
   content: 正在检测
   collapsed: true
@@ -18,7 +18,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/route.png
   backgroundColor: '#707887'
   argument: '{"group": "Proxies", "color": "#137EDA", "url": "https://www.gstatic.com/generate_204"}'
-- name: sc-netflix
+- name: sc3-netflix
   title: Netflix
   content: 正在检测
   collapsed: true
@@ -26,7 +26,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/netflix.png
   backgroundColor: '#707887'
   argument: '{"group": "Netflix", "color": "#D71024", "url": "https://www.netflix.com/"}'
-- name: sc-hbo
+- name: sc3-hbo
   title: HBO
   content: 正在检测
   collapsed: true
@@ -34,7 +34,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/hbo.png
   backgroundColor: '#707887'
   argument: '{"group": "HBO", "color": "#6435C7", "url": "https://www.hbomax.com/"}'
-- name: sc-disney
+- name: sc3-disney
   title: DisneyPlus
   content: 正在检测
   collapsed: true
@@ -42,7 +42,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/disney.png
   backgroundColor: '#707887'
   argument: '{"group": "DisneyPlus", "color": "#1749A6", "url": "https://www.disneyplus.com/"}'
-- name: sc-youtube
+- name: sc3-youtube
   title: YouTube
   content: 正在检测
   collapsed: true
@@ -50,7 +50,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/youtube.png
   backgroundColor: '#707887'
   argument: '{"group": "YouTube", "color": "#E22B36", "url": "https://www.youtube.com/generate_204"}'
-- name: sc-bahamut
+- name: sc3-bahamut
   title: Bahamut
   content: 正在检测
   collapsed: true
@@ -58,7 +58,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bahamut.png
   backgroundColor: '#707887'
   argument: '{"group": "Bahamut", "color": "#008A9B", "url": "https://www.gamer.com.tw/"}'
-- name: sc-bilibili
+- name: sc3-bilibili
   title: Bilibili
   content: 正在检测
   collapsed: true
@@ -66,7 +66,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bilibili.png
   backgroundColor: '#707887'
   argument: '{"group": "Bilibili", "color": "#DC567E", "url": "https://www.bilibili.com/"}'
-- name: sc-tv
+- name: sc3-tv
   title: MyTVSuper
   content: 正在检测
   collapsed: true
@@ -74,7 +74,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/tv.png
   backgroundColor: '#707887'
   argument: '{"group": "MyTVSuper", "color": "#247E66", "url": "https://www.mytvsuper.com/"}'
-- name: sc-openai
+- name: sc3-openai
   title: AI
   content: 正在检测
   collapsed: true
@@ -82,7 +82,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/openai.png
   backgroundColor: '#707887'
   argument: '{"group": "AI", "color": "#36846F", "url": "https://chatgpt.com/"}'
-- name: sc-telegram
+- name: sc3-telegram
   title: Telegram
   content: 正在检测
   collapsed: true
@@ -90,7 +90,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/telegram.png
   backgroundColor: '#707887'
   argument: '{"group": "Telegram", "color": "#1688C4", "url": "https://telegram.org/"}'
-- name: sc-bitcoin
+- name: sc3-bitcoin
   title: Crypto
   content: 正在检测
   collapsed: true
@@ -98,7 +98,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bitcoin.png
   backgroundColor: '#707887'
   argument: '{"group": "Crypto", "color": "#C57114", "url": "https://www.coingecko.com/"}'
-- name: sc-steam
+- name: sc3-steam
   title: Steam
   content: 正在检测
   collapsed: true
@@ -106,7 +106,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/steam.png
   backgroundColor: '#707887'
   argument: '{"group": "Steam", "color": "#16496C", "url": "https://store.steampowered.com/"}'
-- name: sc-epicgames
+- name: sc3-epicgames
   title: Epic
   content: 正在检测
   collapsed: true
@@ -114,7 +114,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/epicgames.png
   backgroundColor: '#707887'
   argument: '{"group": "Epic", "color": "#343741", "url": "https://store.epicgames.com/"}'
-- name: sc-xbox
+- name: sc3-xbox
   title: Xbox
   content: 正在检测
   collapsed: true
@@ -122,7 +122,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/xbox.png
   backgroundColor: '#707887'
   argument: '{"group": "Xbox", "color": "#20823A", "url": "https://www.xbox.com/"}'
-- name: sc-playstation
+- name: sc3-playstation
   title: PlayStation
   content: 正在检测
   collapsed: true
@@ -130,7 +130,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/playstation.png
   backgroundColor: '#707887'
   argument: '{"group": "PlayStation", "color": "#1657BD", "url": "https://www.playstation.com/"}'
-- name: sc-microsoft
+- name: sc3-microsoft
   title: Microsoft
   content: 正在检测
   collapsed: true
@@ -138,7 +138,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/microsoft.png
   backgroundColor: '#707887'
   argument: '{"group": "Microsoft", "color": "#2674AB", "url": "https://www.microsoft.com/"}'
-- name: sc-googlescholar
+- name: sc3-googlescholar
   title: Scholar
   content: 正在检测
   collapsed: true
@@ -146,7 +146,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/googlescholar.png
   backgroundColor: '#707887'
   argument: '{"group": "Scholar", "color": "#356DD4", "url": "https://scholar.google.com/"}'
-- name: sc-apple
+- name: sc3-apple
   title: Apple
   content: 正在检测
   collapsed: true
@@ -154,7 +154,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/apple.png
   backgroundColor: '#707887'
   argument: '{"group": "Apple", "color": "#535762", "url": "https://www.apple.com/"}'
-- name: sc-google
+- name: sc3-google
   title: Google
   content: 正在检测
   collapsed: true
@@ -162,7 +162,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/google.png
   backgroundColor: '#707887'
   argument: '{"group": "Google", "color": "#366AD2", "url": "https://www.google.com/generate_204"}'
-- name: sc-tiktok
+- name: sc3-tiktok
   title: Tiktok
   content: 正在检测
   collapsed: true
@@ -170,7 +170,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/tiktok.png
   backgroundColor: '#707887'
   argument: '{"group": "Tiktok", "color": "#26252E", "url": "https://www.tiktok.com/"}'
-- name: sc-direct
+- name: sc3-direct
   title: 🎯Direct
   content: 正在检测
   collapsed: true
@@ -178,7 +178,7 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/direct.png
   backgroundColor: '#707887'
   argument: '{"group": "🎯Direct", "color": "#008779", "url": "https://www.apple.com.cn/"}'
-- name: sc-final
+- name: sc3-final
   title: ✈️Final
   content: 正在检测
   collapsed: true
@@ -187,72 +187,72 @@ tiles:
   backgroundColor: '#707887'
   argument: '{"group": "✈️Final", "color": "#7850C1", "url": "https://www.gstatic.com/generate_204"}'
 script-providers:
-  sc-route:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-route:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-netflix:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-netflix:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-hbo:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-hbo:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-disney:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-disney:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-youtube:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-youtube:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-bahamut:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-bahamut:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-bilibili:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-bilibili:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-tv:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-tv:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-openai:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-openai:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-telegram:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-telegram:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-bitcoin:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-bitcoin:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-steam:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-steam:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-epicgames:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-epicgames:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-xbox:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-xbox:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-playstation:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-playstation:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-microsoft:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-microsoft:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-googlescholar:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-googlescholar:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-apple:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-apple:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-google:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-google:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-tiktok:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-tiktok:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-direct:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-direct:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-final:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
+  sc3-final:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
     interval: 86400
-  sc-ip:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/ip.js
+  sc3-ip:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/ip.js
     interval: 86400

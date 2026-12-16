@@ -8,6 +8,16 @@
 https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/Cards.stoverride
 ~~~
 
+## 无法读取策略组时
+
+如果旧卡片全部显示「未找到策略组」，请停用旧覆写，再从下方地址导入同一套新版卡片。不要同时启用两份。
+
+~~~
+https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/Cards.stoverride
+~~~
+
+新版支持回调与 Promise。策略列表不可用时，直接向 Stash 指定配置里的策略组名，显示「按组检测」或「按组 IP」。此时无法确认节点名，也无法验证客户端是否按指定组转发。请核对策略组拼写与连接记录。若列表可读但找不到对应组，卡片会提示缺失并停止请求。无需提供机场订阅、令牌或开放局域网控制端口。
+
 ## 出口 IP
 
 首张卡每 15 分钟通过 Proxies 策略组查询 Cloudflare 的 [trace 接口](https://www.cloudflare.com/cdn-cgi/trace)，显示该次请求的 IPv4 或 IPv6 地址和国家或地区代码。Cloudflare 可看到该次出口 IP，脚本不保存查询记录。公开截图前请遮住 IP。

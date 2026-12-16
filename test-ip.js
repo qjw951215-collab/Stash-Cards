@@ -3,7 +3,7 @@ async function test(text,expected,exists=true,status=200){
  let result,called=false
  await vm.runInNewContext(fs.readFileSync('ip.js','utf8'),{
    $done:d=>result=d,
-   $stash:{selectGroupDetails:async()=>({groups:exists?{Proxies:['A']}:{}})},
+   $stash:{selectGroupDetails:async()=>({groups:exists?{Proxies:['A']}:{Netflix:['A']}})},
    $httpAPI:async()=>({proxies:{}}),
    $httpClient:{get:(opt,cb)=>{
      called=true
