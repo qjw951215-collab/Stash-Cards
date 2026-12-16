@@ -1,12 +1,24 @@
 # stash第三方服务订阅
 
-在 Stash 的「第三方服务」面板显示 1 张出口 IP 卡和 22 个策略组的出口和入口连通状态。原生策略组列表保持不变。
+在 Stash 的「第三方服务」面板显示 1 张出口 IP 卡和 25 张服务卡，展示出口地区与连通状态。原生策略组列表保持不变。
 
 复制到 Stash → 覆写 → ＋ → 从 URL 添加，启用后进入首页第三方服务面板刷新。需要支持 [tiles](https://stash.wiki/script/tile) 和 [脚本控制 API](https://stash.wiki/script/syntax-and-interface) 的版本。
 
 ~~~
 https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/Cards.stoverride
 ~~~
+
+## Bybit、Krak、Bitget Wallet
+
+三张卡排在 Crypto 后面，分别检测 www.bybit.com、krak.app 和 web3.bitget.com。已订阅本仓库的用户刷新原覆写即可获取新卡。
+
+三张卡共用「钱包固定 · TW」。请同时启用下方通用钱包覆写，或使用已有的同名策略组。旧版指定 Taiwan 01 的钱包覆写不会创建此组，请勿与通用版同时启用。
+
+~~~
+https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/main/wallet-auto.stoverride
+~~~
+
+首次使用请在策略组确认节点。卡片本身不更改分流。若显示「按组检测」，请在连接记录核对实际出口，尤其是在未配置该组时。官网响应仅表示入口连通，无法验证账户或交易功能。
 
 ## 无法读取策略组时
 
@@ -30,7 +42,7 @@ https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/Cards.sto
 
 每组并行请求服务入口和 Cloudflare trace，均指定该组解析出的同一节点。地区来自 trace 返回的 loc，未使用节点名称推断。查询失败显示「未知」，不自动改走其他出口。该地区只代表本次检测出口，不保证与应用实际请求、服务账号或流媒体解锁地区相同。
 
-每轮最多额外发起 22 次 HTTPS 查询。直连组会让 Cloudflare 看到本地公网 IP，代理组会显示对应出口。脚本不记录 IP，策略组卡上仅显示国家或地区。首张出口 IP 卡仍单独显示 Proxies 的完整地址。
+每轮最多额外发起 25 次 HTTPS 查询。直连组会让 Cloudflare 看到本地公网 IP，代理组会显示对应出口。脚本不记录 IP，策略组卡上仅显示国家或地区。首张出口 IP 卡仍单独显示 Proxies 的完整地址。
 
 ## 服务卡片
 

@@ -9,6 +9,9 @@ MyTVSuper 247E66 tv www.mytvsuper.com/
 AI 36846F openai chatgpt.com/
 Telegram 1688C4 telegram telegram.org/
 Crypto C57114 bitcoin www.coingecko.com/
+Bybit E58A09 bybit www.bybit.com/
+Krak 7352E7 krak krak.app/
+Bitget_Wallet 009CA7 bitget web3.bitget.com/
 Steam 16496C steam store.steampowered.com/
 Epic 343741 epicgames store.epicgames.com/
 Xbox 20823A xbox www.xbox.com/

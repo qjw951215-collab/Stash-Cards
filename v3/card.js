@@ -1,6 +1,6 @@
 // Stash tile. Read-only local policy selection, parallel service and exit checks via the same selected policy.
 (async () => {
-  const {group, url, color} = JSON.parse($argument)
+  const {group, url, color, title = group} = JSON.parse($argument)
   // Read local policy data if available. Both callback and Promise APIs exist.
   const key = s => s.replace(/[\s\uFE0F\u200B]/g,'').toLowerCase()
   const choices = Object.create(null)
@@ -48,7 +48,7 @@
   const matched = lookup()
   const unavailable = Object.keys(choices).length===0
   const gray = '#707887'
-  const show = (content, backgroundColor = gray) => $done({title:group, content, backgroundColor})
+  const show = (content, backgroundColor = gray) => $done({title, content, backgroundColor})
   try {
     let node = matched || (unavailable ? group : null)
     let byGroup = unavailable
@@ -86,12 +86,12 @@
         NL:'荷兰',IN:'印度',MY:'马来西亚',TH:'泰国',VN:'越南',TR:'土耳其'}
       const flag = String.fromCodePoint(...code.split('').map(c=>127397+c.charCodeAt(0)))
       const label = names[code] || code
-      region = flag + (Array.from(group).length + label.length*2 > 14 ? code : label)
+      region = flag + (Array.from(title).length + label.length*2 > 14 ? code : label)
     }
     const status = service.status
     const ok = status >= 200 && status < 400
     $done({
-      title: group+' · '+region,
+      title: title+' · '+region,
       content: (ok ? '可达' : status ? 'HTTP '+status : '未连通')+' · '+(byGroup ? '按组检测' : node),
       backgroundColor: ok ? color : status ? '#A96723' : gray
     })

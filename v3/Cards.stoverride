@@ -98,6 +98,30 @@ tiles:
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bitcoin.png
   backgroundColor: '#707887'
   argument: '{"group": "Crypto", "color": "#C57114", "url": "https://www.coingecko.com/"}'
+- name: sc3-bybit
+  title: Bybit
+  content: 正在检测
+  collapsed: true
+  interval: 900
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bybit.png
+  backgroundColor: '#707887'
+  argument: '{"group": "钱包固定 · TW", "color": "#E58A09", "url": "https://www.bybit.com/", "title": "Bybit"}'
+- name: sc3-krak
+  title: Krak
+  content: 正在检测
+  collapsed: true
+  interval: 900
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/krak.png
+  backgroundColor: '#707887'
+  argument: '{"group": "钱包固定 · TW", "color": "#7352E7", "url": "https://krak.app/", "title": "Krak"}'
+- name: sc3-bitget
+  title: Bitget Wallet
+  content: 正在检测
+  collapsed: true
+  interval: 900
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bitget.png
+  backgroundColor: '#707887'
+  argument: '{"group": "钱包固定 · TW", "color": "#009CA7", "url": "https://web3.bitget.com/", "title": "Bitget Wallet"}'
 - name: sc3-steam
   title: Steam
   content: 正在检测
@@ -219,6 +243,15 @@ script-providers:
     interval: 86400
   sc3-bitcoin:
     url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
+    interval: 86400
+  sc3-bybit:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/wallet.js
+    interval: 86400
+  sc3-krak:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/wallet.js
+    interval: 86400
+  sc3-bitget:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/wallet.js
     interval: 86400
   sc3-steam:
     url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
