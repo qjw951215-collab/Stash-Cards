@@ -1,5 +1,5 @@
 name: stash第三方服务订阅
-desc: 出口 IP、地区、当前节点与服务连通状态
+desc: 逐组检测出口归属地、当前节点与服务连通状态
 category: 网络工具
 tiles:
 - name: sc-ip
@@ -187,70 +187,70 @@ tiles:
   argument: '{"group": "✈️Final", "color": "#7850C1", "url": "https://www.gstatic.com/generate_204"}'
 script-providers:
   sc-route:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-netflix:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-hbo:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-disney:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-youtube:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-bahamut:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-bilibili:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-tv:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-openai:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-telegram:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-bitcoin:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-steam:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-epicgames:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-xbox:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-playstation:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-microsoft:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-googlescholar:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-apple:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-google:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-tiktok:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-direct:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-final:
-    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js?v=2
     interval: 86400
   sc-ip:
     url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/ip.js

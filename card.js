@@ -1,9 +1,9 @@
-// Stash tile. Read-only local policy selection, one HTTPS HEAD per refresh.
+// Stash tile. Read-only local policy selection, parallel service and exit checks via the same selected policy.
 (async () => {
   const {group, url, color} = JSON.parse($argument)
   const key = s => s.replace(/[\s\uFE0F]/g, '').toLowerCase()
   const gray = '#707887'
-  const show = (content, backgroundColor = gray) => $done({content, backgroundColor})
+  const show = (content, backgroundColor = gray) => $done({title:group, content, backgroundColor})
   try {
     let choices = {}
     if (typeof $stash !== 'undefined' && $stash.selectGroupDetails) {
@@ -33,12 +33,39 @@
       node = choices[node]
     }
     if (/^REJECT/i.test(node)) return show('已拒绝 · '+node)
-    const status = await new Promise(resolve => $httpClient.head({
-      url, timeout: 5, 'auto-cookie': false, 'auto-redirect': false,
-      headers: {'X-Stash-Selected-Proxy': encodeURIComponent(node)}
-    }, (err, res) => resolve(err || !res ? 0 : Number(res.status || res.statusCode))))
+    // Never retry a failed lookup through a different route.
+    function probe(method, target) {
+      return new Promise(resolve => {
+        $httpClient[method]({
+          url: target, timeout: 5, 'auto-cookie': false, 'auto-redirect': false,
+          headers: {'X-Stash-Selected-Proxy': encodeURIComponent(node),
+                    'Cache-Control': 'no-cache'}
+        }, (err, res, body) => resolve({
+          status: err || !res ? 0 : Number(res.status || res.statusCode),
+          body: typeof body === 'string' ? body : ''
+        }))
+      }).catch(() => ({status:0,body:''}))
+    }
+    const [service, trace] = await Promise.all([
+      probe('head',url), probe('get','https://www.cloudflare.com/cdn-cgi/trace')
+    ])
+    const loc = /^loc=([A-Z]{2})$/m.exec(trace.body)
+    let region = '未知'
+    if (trace.status === 200 && /^ip=[a-f0-9:.]+$/im.test(trace.body) && loc && loc[1] !== 'XX') {
+      const code = loc[1]
+      const names = {US:'美国',HK:'香港',TW:'台湾',CN:'中国',MO:'澳门',JP:'日本',
+        SG:'新加坡',KR:'韩国',GB:'英国',DE:'德国',FR:'法国',CA:'加拿大',AU:'澳洲',
+        NL:'荷兰',IN:'印度',MY:'马来西亚',TH:'泰国',VN:'越南',TR:'土耳其'}
+      const flag = String.fromCodePoint(...code.split('').map(c=>127397+c.charCodeAt(0)))
+      const label = names[code] || code
+      region = flag + (Array.from(group).length + label.length*2 > 14 ? code : label)
+    }
+    const status = service.status
     const ok = status >= 200 && status < 400
-    show((ok ? '可达' : status ? 'HTTP '+status : '未连通')+' · '+node,
-         ok ? color : status ? '#A96723' : gray)
+    $done({
+      title: group+' · '+region,
+      content: (ok ? '可达' : status ? 'HTTP '+status : '未连通')+' · '+node,
+      backgroundColor: ok ? color : status ? '#A96723' : gray
+    })
   } catch (_) { show('读取或检测失败') }
 })().catch(() => $done({content:'参数错误',backgroundColor:'#707887'}))
