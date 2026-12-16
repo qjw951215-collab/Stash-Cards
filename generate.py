@@ -11,6 +11,9 @@ for line in Path('groups.txt').read_text().splitlines():
     tiles.append(dict(name=name,title=group,content='正在检测',collapsed=True,interval=900,
       icon=root+'icons/'+icon+'.png',backgroundColor='#707887',
       argument=json.dumps(dict(group=group,color='#'+color,url='https://'+target),ensure_ascii=False)))
-config=dict(name='策略组卡片',desc='显示所选节点与服务入口连通状态',category='网络工具',tiles=tiles)
+scripts['sc-ip']={'url':root+'ip.js','interval':86400}
+tiles.insert(0,dict(name='sc-ip',title='出口 IP',content='正在检测',collapsed=True,
+    interval=900,icon='globe',backgroundColor='#087D93'))
+config=dict(name='stash第三方服务订阅',desc='出口 IP、地区、当前节点与服务连通状态',category='网络工具',tiles=tiles)
 config['script-providers']=scripts
 Path('Cards.stoverride').write_text(yaml.safe_dump(config,allow_unicode=True,sort_keys=False,width=500))

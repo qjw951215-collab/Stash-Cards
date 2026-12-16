@@ -1,7 +1,14 @@
-name: 策略组卡片
-desc: 显示所选节点与服务入口连通状态
+name: stash第三方服务订阅
+desc: 出口 IP、地区、当前节点与服务连通状态
 category: 网络工具
 tiles:
+- name: sc-ip
+  title: 出口 IP
+  content: 正在检测
+  collapsed: true
+  interval: 900
+  icon: globe
+  backgroundColor: '#087D93'
 - name: sc-route
   title: Proxies
   content: 正在检测
@@ -244,4 +251,7 @@ script-providers:
     interval: 86400
   sc-final:
     url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/card.js
+    interval: 86400
+  sc-ip:
+    url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/ip.js
     interval: 86400
