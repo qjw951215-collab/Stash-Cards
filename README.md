@@ -1,32 +1,20 @@
-# stash第三方服务订阅
+# Stash 第三方服务磁贴 · V3
 
-在 Stash 的「第三方服务」面板显示 1 张出口 IP 卡和 25 张服务卡，展示出口地区与连通状态。原生策略组列表保持不变。
+1 张出口 IP 卡和 25 张服务卡。应用使用品牌图标，直连、代理和默认分流保留功能图标。卡片只检测，不切换节点。
 
-复制到 Stash → 覆写 → ＋ → 从 URL 添加，启用后进入首页第三方服务面板刷新。需要支持 [tiles](https://stash.wiki/script/tile) 和 [脚本控制 API](https://stash.wiki/script/syntax-and-interface) 的版本。
-
-~~~
-https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/Cards.stoverride
-~~~
-
-## Bybit、Krak、Bitget Wallet
-
-三张卡排在 Crypto 后面，分别检测 www.bybit.com、krak.app 和 web3.bitget.com。已订阅本仓库的用户刷新原覆写即可获取新卡。
-
-三张卡共用「钱包固定 · TW」。请同时启用下方通用钱包覆写，或使用已有的同名策略组。旧版指定 Taiwan 01 的钱包覆写不会创建此组，请勿与通用版同时启用。
-
-~~~
-https://raw.githubusercontent.com/qjw951215-collab/stable-wallet-rules/main/wallet-auto.stoverride
-~~~
-
-首次使用请在策略组确认节点。卡片本身不更改分流。若显示「按组检测」，请在连接记录核对实际出口，尤其是在未配置该组时。官网响应仅表示入口连通，无法验证账户或交易功能。
-
-## 无法读取策略组时
-
-如果旧卡片全部显示「未找到策略组」，请停用旧覆写，再从下方地址导入同一套新版卡片。不要同时启用两份。
+## 唯一订阅地址
 
 ~~~
 https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/Cards.stoverride
 ~~~
+
+已用 V3 的用户直接刷新覆写，再进入首页「第三方服务」刷新磁贴。旧版根目录订阅已停止维护并移除，请停用旧版，在 **覆写 → ＋ → 从 URL 添加** 导入上面的地址并启用。请勿同时启用两份。
+
+## 钱包卡片
+
+Bybit、Krak 和 Bitget Wallet 在 Crypto 后面，共用「钱包固定 · TW」策略组。请先在该组中确认节点。尚未建组的用户可参考[钱包分流设置](https://github.com/qjw951215-collab/stable-wallet-rules#stash)。官网响应无法验证账户或交易功能。
+
+## 无法读取策略组时
 
 新版支持回调与 Promise。策略列表不可用时，直接向 Stash 指定配置里的策略组名，显示「按组检测」或「按组 IP」。此时无法确认节点名，也无法验证客户端是否按指定组转发。请核对策略组拼写与连接记录。若列表可读但找不到对应组，卡片会提示缺失并停止请求。无需提供机场订阅、令牌或开放局域网控制端口。
 
@@ -54,4 +42,4 @@ https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/Cards.sto
 - 琥珀色显示 HTTP 状态码，部分站点会拒绝 HEAD 请求。
 - 灰色表示未连通、策略组缺失或无法读取。长节点名可能因系统布局截断。
 
-修改 groups.txt 后运行 python3 generate.py（需要 PyYAML），运行 node test.js 验证模拟场景。图标部分来自 [Simple Icons 13.20.0](https://github.com/simple-icons/simple-icons/tree/13.20.0)，商标归对应权利人所有。
+修改 groups.txt 后运行 python3 generate.py（需要 PyYAML），运行 node test.js 验证模拟场景。应用图标来自各服务网站的 favicon（通过 Google S2 获取），随仓库托管。部分功能图标来自 [Simple Icons 13.20.0](https://github.com/simple-icons/simple-icons/tree/13.20.0)，商标归对应权利人所有。

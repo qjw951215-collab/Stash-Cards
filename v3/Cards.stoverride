@@ -11,21 +11,21 @@ tiles:
   icon: globe
   backgroundColor: '#087D93'
 - name: sc3-route
-  title: Proxies
+  title: 代理节点
   content: 正在检测
   collapsed: true
   interval: 900
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/route.png
   backgroundColor: '#707887'
-  argument: '{"group": "Proxies", "color": "#137EDA", "url": "https://www.gstatic.com/generate_204"}'
+  argument: '{"group": "Proxies", "color": "#137EDA", "url": "https://www.gstatic.com/generate_204", "title": "代理节点"}'
 - name: sc3-netflix
   title: Netflix
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/netflix.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/netflix.png
   backgroundColor: '#707887'
-  argument: '{"group": "Netflix", "color": "#D71024", "url": "https://www.netflix.com/"}'
+  argument: '{"group": "Netflix", "color": "#D71024", "url": "https://www.netflix.com/", "title": "Netflix"}'
 - name: sc3-hbo
   title: HBO
   content: 正在检测
@@ -33,63 +33,63 @@ tiles:
   interval: 900
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/hbo.png
   backgroundColor: '#707887'
-  argument: '{"group": "HBO", "color": "#6435C7", "url": "https://www.hbomax.com/"}'
+  argument: '{"group": "HBO", "color": "#6435C7", "url": "https://www.hbomax.com/", "title": "HBO"}'
 - name: sc3-disney
-  title: DisneyPlus
+  title: Disney+
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/disney.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/disney.png
   backgroundColor: '#707887'
-  argument: '{"group": "DisneyPlus", "color": "#1749A6", "url": "https://www.disneyplus.com/"}'
+  argument: '{"group": "DisneyPlus", "color": "#1749A6", "url": "https://www.disneyplus.com/", "title": "Disney+"}'
 - name: sc3-youtube
   title: YouTube
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/youtube.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/youtube.png
   backgroundColor: '#707887'
-  argument: '{"group": "YouTube", "color": "#E22B36", "url": "https://www.youtube.com/generate_204"}'
+  argument: '{"group": "YouTube", "color": "#E22B36", "url": "https://www.youtube.com/generate_204", "title": "YouTube"}'
 - name: sc3-bahamut
-  title: Bahamut
+  title: 巴哈姆特
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bahamut.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/bahamut.png
   backgroundColor: '#707887'
-  argument: '{"group": "Bahamut", "color": "#008A9B", "url": "https://www.gamer.com.tw/"}'
+  argument: '{"group": "Bahamut", "color": "#008A9B", "url": "https://www.gamer.com.tw/", "title": "巴哈姆特"}'
 - name: sc3-bilibili
-  title: Bilibili
+  title: 哔哩哔哩
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bilibili.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/bilibili.png
   backgroundColor: '#707887'
-  argument: '{"group": "Bilibili", "color": "#DC567E", "url": "https://www.bilibili.com/"}'
+  argument: '{"group": "Bilibili", "color": "#DC567E", "url": "https://www.bilibili.com/", "title": "哔哩哔哩"}'
 - name: sc3-tv
-  title: MyTVSuper
+  title: myTV SUPER
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/tv.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/tv.png
   backgroundColor: '#707887'
-  argument: '{"group": "MyTVSuper", "color": "#247E66", "url": "https://www.mytvsuper.com/"}'
+  argument: '{"group": "MyTVSuper", "color": "#247E66", "url": "https://www.mytvsuper.com/", "title": "myTV SUPER"}'
 - name: sc3-openai
-  title: AI
+  title: ChatGPT
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/openai.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/openai.png
   backgroundColor: '#707887'
-  argument: '{"group": "AI", "color": "#36846F", "url": "https://chatgpt.com/"}'
+  argument: '{"group": "AI", "color": "#36846F", "url": "https://chatgpt.com/", "title": "ChatGPT"}'
 - name: sc3-telegram
   title: Telegram
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/telegram.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/telegram.png
   backgroundColor: '#707887'
-  argument: '{"group": "Telegram", "color": "#1688C4", "url": "https://telegram.org/"}'
+  argument: '{"group": "Telegram", "color": "#1688C4", "url": "https://telegram.org/", "title": "Telegram"}'
 - name: sc3-bitcoin
   title: Crypto
   content: 正在检测
@@ -97,13 +97,13 @@ tiles:
   interval: 900
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bitcoin.png
   backgroundColor: '#707887'
-  argument: '{"group": "Crypto", "color": "#C57114", "url": "https://www.coingecko.com/"}'
+  argument: '{"group": "Crypto", "color": "#C57114", "url": "https://www.coingecko.com/", "title": "Crypto"}'
 - name: sc3-bybit
   title: Bybit
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bybit.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/bybit.png
   backgroundColor: '#707887'
   argument: '{"group": "钱包固定 · TW", "color": "#E58A09", "url": "https://www.bybit.com/", "title": "Bybit"}'
 - name: sc3-krak
@@ -111,7 +111,7 @@ tiles:
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/krak.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/krak.png
   backgroundColor: '#707887'
   argument: '{"group": "钱包固定 · TW", "color": "#7352E7", "url": "https://krak.app/", "title": "Krak"}'
 - name: sc3-bitget
@@ -119,7 +119,7 @@ tiles:
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/bitget.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/bitget.png
   backgroundColor: '#707887'
   argument: '{"group": "钱包固定 · TW", "color": "#009CA7", "url": "https://web3.bitget.com/", "title": "Bitget Wallet"}'
 - name: sc3-steam
@@ -127,89 +127,89 @@ tiles:
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/steam.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/steam.png
   backgroundColor: '#707887'
-  argument: '{"group": "Steam", "color": "#16496C", "url": "https://store.steampowered.com/"}'
+  argument: '{"group": "Steam", "color": "#16496C", "url": "https://store.steampowered.com/", "title": "Steam"}'
 - name: sc3-epicgames
-  title: Epic
+  title: Epic Games
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/epicgames.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/epicgames.png
   backgroundColor: '#707887'
-  argument: '{"group": "Epic", "color": "#343741", "url": "https://store.epicgames.com/"}'
+  argument: '{"group": "Epic", "color": "#343741", "url": "https://store.epicgames.com/", "title": "Epic Games"}'
 - name: sc3-xbox
   title: Xbox
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/xbox.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/xbox.png
   backgroundColor: '#707887'
-  argument: '{"group": "Xbox", "color": "#20823A", "url": "https://www.xbox.com/"}'
+  argument: '{"group": "Xbox", "color": "#20823A", "url": "https://www.xbox.com/", "title": "Xbox"}'
 - name: sc3-playstation
   title: PlayStation
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/playstation.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/playstation.png
   backgroundColor: '#707887'
-  argument: '{"group": "PlayStation", "color": "#1657BD", "url": "https://www.playstation.com/"}'
+  argument: '{"group": "PlayStation", "color": "#1657BD", "url": "https://www.playstation.com/", "title": "PlayStation"}'
 - name: sc3-microsoft
   title: Microsoft
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/microsoft.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/microsoft.png
   backgroundColor: '#707887'
-  argument: '{"group": "Microsoft", "color": "#2674AB", "url": "https://www.microsoft.com/"}'
+  argument: '{"group": "Microsoft", "color": "#2674AB", "url": "https://www.microsoft.com/", "title": "Microsoft"}'
 - name: sc3-googlescholar
-  title: Scholar
+  title: Google 学术
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/googlescholar.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/googlescholar.png
   backgroundColor: '#707887'
-  argument: '{"group": "Scholar", "color": "#356DD4", "url": "https://scholar.google.com/"}'
+  argument: '{"group": "Scholar", "color": "#356DD4", "url": "https://scholar.google.com/", "title": "Google 学术"}'
 - name: sc3-apple
   title: Apple
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/apple.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/apple.png
   backgroundColor: '#707887'
-  argument: '{"group": "Apple", "color": "#535762", "url": "https://www.apple.com/"}'
+  argument: '{"group": "Apple", "color": "#535762", "url": "https://www.apple.com/", "title": "Apple"}'
 - name: sc3-google
   title: Google
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/google.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/google.png
   backgroundColor: '#707887'
-  argument: '{"group": "Google", "color": "#366AD2", "url": "https://www.google.com/generate_204"}'
+  argument: '{"group": "Google", "color": "#366AD2", "url": "https://www.google.com/generate_204", "title": "Google"}'
 - name: sc3-tiktok
-  title: Tiktok
+  title: TikTok
   content: 正在检测
   collapsed: true
   interval: 900
-  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/tiktok.png
+  icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/icons/tiktok.png
   backgroundColor: '#707887'
-  argument: '{"group": "Tiktok", "color": "#26252E", "url": "https://www.tiktok.com/"}'
+  argument: '{"group": "Tiktok", "color": "#26252E", "url": "https://www.tiktok.com/", "title": "TikTok"}'
 - name: sc3-direct
-  title: 🎯Direct
+  title: 直连
   content: 正在检测
   collapsed: true
   interval: 900
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/direct.png
   backgroundColor: '#707887'
-  argument: '{"group": "🎯Direct", "color": "#008779", "url": "https://www.apple.com.cn/"}'
+  argument: '{"group": "🎯Direct", "color": "#008779", "url": "https://www.apple.com.cn/", "title": "直连"}'
 - name: sc3-final
-  title: ✈️Final
+  title: 默认分流
   content: 正在检测
   collapsed: true
   interval: 900
   icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/final.png
   backgroundColor: '#707887'
-  argument: '{"group": "✈️Final", "color": "#7850C1", "url": "https://www.gstatic.com/generate_204"}'
+  argument: '{"group": "✈️Final", "color": "#7850C1", "url": "https://www.gstatic.com/generate_204", "title": "默认分流"}'
 script-providers:
   sc3-route:
     url: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/card.js
