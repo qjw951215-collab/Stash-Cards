@@ -1,6 +1,7 @@
 name: stash第三方服务订阅
 desc: 逐组检测出口归属地、当前节点与服务连通状态
 category: 网络工具
+icon: https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/icons/cards.png
 tiles:
 - name: sc-ip
   title: 出口 IP

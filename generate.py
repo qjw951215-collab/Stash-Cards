@@ -14,6 +14,6 @@ for line in Path('groups.txt').read_text().splitlines():
 scripts['sc-ip']={'url':root+'ip.js','interval':86400}
 tiles.insert(0,dict(name='sc-ip',title='出口 IP',content='正在检测',collapsed=True,
     interval=900,icon='globe',backgroundColor='#087D93'))
-config=dict(name='stash第三方服务订阅',desc='逐组检测出口归属地、当前节点与服务连通状态',category='网络工具',tiles=tiles)
+config=dict(name='stash第三方服务订阅',desc='逐组检测出口归属地、当前节点与服务连通状态',category='网络工具',icon=root+'icons/cards.png',tiles=tiles)
 config['script-providers']=scripts
 Path('Cards.stoverride').write_text(yaml.safe_dump(config,allow_unicode=True,sort_keys=False,width=500))
