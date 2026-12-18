@@ -1,5 +1,10 @@
 # Stash 第三方服务磁贴 · V3
 
+Stash dashboard tiles for service reachability, selected outbound node and exit IP region. Read-only checks do not change routing or prove service unlock.
+
+**快速入口 / Quick links：** [V3 覆写订阅](https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/Cards.stoverride)
+
+
 1 张出口 IP 卡和 25 张服务卡。应用使用品牌图标，直连、代理和默认分流保留功能图标。卡片只检测，不切换节点。
 
 ## 唯一订阅地址
@@ -43,3 +48,10 @@ Bybit、Krak 和 Bitget Wallet 在 Crypto 后面，共用「钱包固定 · TW�
 - 灰色表示未连通、策略组缺失或无法读取。长节点名可能因系统布局截断。
 
 修改 groups.txt 后运行 python3 generate.py（需要 PyYAML），运行 node test.js 验证模拟场景。应用图标来自各服务网站的 favicon（通过 Google S2 获取），随仓库托管。部分功能图标来自 [Simple Icons 13.20.0](https://github.com/simple-icons/simple-icons/tree/13.20.0)，商标归对应权利人所有。
+
+
+## 支持与反馈 / Support
+
+如果项目对你有帮助，欢迎在仓库右上角点击 ⭐ Star，方便之后找到更新。If this project helps, consider starring it. [反馈问题 / Issues](https://github.com/qjw951215-collab/Stash-Cards/issues) 时请不要附上账号、密码或私有订阅地址。
+
+**相关项目 / Related projects：** [Apple-ai](https://github.com/qjw951215-collab/Apple-ai) · [stable-wallet-rules](https://github.com/qjw951215-collab/stable-wallet-rules) · [Shadowrocket-Stash-AdBlock](https://github.com/qjw951215-collab/Shadowrocket-Stash-AdBlock)
