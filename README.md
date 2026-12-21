@@ -1,5 +1,7 @@
 # Stash 第三方服务磁贴 · V3
 
+[项目与订阅总目录](https://github.com/qjw951215-collab/OpenClash-Loon-Rules#项目与订阅总目录) / 实用工具 · Stash
+
 Stash dashboard tiles for service reachability, selected outbound node and exit IP region. Read-only checks do not change routing or prove service unlock.
 
 **快速入口 / Quick links：** [V3 覆写订阅](https://raw.githubusercontent.com/qjw951215-collab/Stash-Cards/main/v3/Cards.stoverride)
